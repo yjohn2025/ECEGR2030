@@ -1,0 +1,10 @@
+GAME RECORD
+Player Name: 1 | Total Survival Rounds: 0 | Final Liquidity Balance: $0
+Player Name: 2 | Total Survival Rounds: 1 | Final Liquidity Balance: $45
+
+
+GAME RECORD
+Player Name: yyyyyy | Total Survival Rounds: 0 | Final Liquidity Balance: $0
+Player Name: xxxxxxx | Total Survival Rounds: 1 | Final Liquidity Balance: $0
+
+
